@@ -1,0 +1,32 @@
+﻿<Window
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:XamDataGrid_sample"
+        x:Class="XamDataGrid_sample.MainWindow"
+        xmlns:igDP="http://infragistics.com/DataPresenter"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800" Loaded="Window_Loaded">
+    <Window.DataContext>
+        <local:MainWindowViewModel/>
+    </Window.DataContext>
+    <Grid>
+        <!--★DataSource の設定はMainWindow.xaml.csで行う-->
+        <igDP:XamDataGrid x:Name="xamDataGrid1">
+
+            <!--★以下の設定を MainWindow.xaml.cs で実装する-->
+            
+            <!--<igDP:XamDataGrid.FieldLayoutSettings>
+                <igDP:FieldLayoutSettings AutoGenerateFields="False" />
+            </igDP:XamDataGrid.FieldLayoutSettings>
+            
+            <igDP:XamDataGrid.FieldLayouts>
+                <igDP:FieldLayout>
+                    <igDP:Field Name="Id" Label="ID" AllowEdit="{igDP:FieldBinding IsAllowEdit}"/>
+                    <igDP:TextField Name="Name" Label="NAME"/>
+                </igDP:FieldLayout>
+            </igDP:XamDataGrid.FieldLayouts>-->
+        </igDP:XamDataGrid>
+    </Grid>
+</Window>
